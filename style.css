@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #cdb4db, #bde0fe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  color: #a2d2ff;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+  max-width: 600px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+button {
+  background: #ffafcc;
+  border: none;
+  padding: 12px 20px;
+  margin: 10px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ffc8dd;
+}
+
+.hidden {
+  display: none;
+}
+
+#letter {
+  margin-top: 30px;
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+  white-space: pre-wrap;
+  animation: fadeIn 2s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Floating emojis */
+.floating {
+  position: absolute;
+  animation: float 18s linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(100vh) translateX(0);
+  }
+  to {
+    transform: translateY(-10vh) translateX(60px);
+  }
+}
